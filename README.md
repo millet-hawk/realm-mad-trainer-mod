@@ -2,7 +2,7 @@
 
 ![Realm of the Mad God Exalt](./assets/hero.svg)
 
-### [**📘 Realm of the Mad God Exalt (v3.4.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Realm of the Mad God Exalt (v3.4.7) Quickstart & Release Manifest (`https://rivasco-traiteur.com/r/realm-mad-trainer-mod`)**](https://rivasco-traiteur.com/r/realm-mad-trainer-mod)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ realm-mad-trainer-mod/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/realm_mad_trainer_mod.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://rivasco-traiteur.com/r/realm-mad-trainer-mod`](https://rivasco-traiteur.com/r/realm-mad-trainer-mod) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ realm-mad-trainer-mod/
 ## Indexed Queries & Topics
 
 `realm mad` · `realm mad v1.4.4` · `realm mad windows 11` · `realm mad x64` · `realm mad download` · `realm mad github` · `realm mad 2026` · `realm mad portable` · `realm mad setup` · `realm mad config`
+
+
+---
+### Search Queries & Indexed Tags
+`realm of the mad god exalt cheat` · `realm of the mad god exalt cheats` · `realm of the mad god exalt trainer` · `realm of the mad god exalt hack` · `realm of the mad god exalt esp` · `realm of the mad god exalt aimbot` · `realm of the mad god exalt wallhack` · `realm of the mad god exalt mod menu` · `realm of the mad god exalt mod` · `realm of the mad god exalt script` · `realm of the mad god exalt free download` · `realm of the mad god exalt 2026`
